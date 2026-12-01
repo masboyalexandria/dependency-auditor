@@ -1,0 +1,444 @@
+{
+  "tool": "dependency-auditor",
+  "version": "1.0.0",
+  "projectDir": "/home/hatch/workspace/solana-perps/app",
+  "projectName": "app",
+  "offline": true,
+  "verdict": "yellow",
+  "blockers": [],
+  "warnings": [
+    "1 package(s) with no reference found (possibly unused): react-dom. Verify dynamic imports, plugins, and framework runtime use before removing anything."
+  ],
+  "counts": {
+    "declared": 16,
+    "dependencies": 8,
+    "devDependencies": 8,
+    "installed": 16,
+    "notInstalled": 0,
+    "referencedInCode": 8,
+    "referencedInConfig": 7,
+    "noReferenceFound": 1,
+    "duplicates": 0,
+    "riskySpecs": 0,
+    "licenseFlags": 0,
+    "majorMismatches": 0,
+    "undeclaredImports": 0,
+    "filesScanned": 29
+  },
+  "lockfiles": {
+    "found": [
+      "pnpm-lock.yaml"
+    ],
+    "manager": "pnpm",
+    "status": "ok"
+  },
+  "packages": [
+    {
+      "name": "@anchor-lang/core",
+      "section": "dependencies",
+      "declared": "1.2.2",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "1.2.2",
+      "license": "(MIT OR Apache-2.0)",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "src/components/TradeBox.tsx",
+        "src/lib/wallet.tsx"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "@pm-amm/sdk",
+      "section": "dependencies",
+      "declared": "0.2.0",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "0.2.0",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "src/components/TradeBox.tsx",
+        "src/lib/pm-amm-helpers.ts",
+        "src/lib/server.ts",
+        "src/lib/wallet.tsx"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "@solana/spl-token",
+      "section": "dependencies",
+      "declared": "0.4.15",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "0.4.15",
+      "license": "Apache-2.0",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "src/components/TradeBox.tsx"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "@solana/web3.js",
+      "section": "dependencies",
+      "declared": "1.99.0",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "1.99.0",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "app/api/balances/route.ts",
+        "app/api/faucet/route.ts",
+        "app/api/portfolio/route.ts",
+        "app/portfolio/page.tsx",
+        "src/components/TradeBox.tsx",
+        "src/lib/constants.ts",
+        "src/lib/pm-amm-helpers.ts",
+        "src/lib/server.ts",
+        "src/lib/wallet.tsx"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "@tailwindcss/turbopack",
+      "section": "devDependencies",
+      "declared": "4.3.3",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "4.3.3",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "config",
+      "referenceDetail": [
+        "named in next.config.ts"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "@types/node",
+      "section": "devDependencies",
+      "declared": "^20",
+      "specKind": "caret",
+      "installed": true,
+      "installedVersion": "20.19.43",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "config",
+      "referenceDetail": [
+        "type-only package consumed by the TypeScript compiler (tsconfig.json present)"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "@types/react",
+      "section": "devDependencies",
+      "declared": "^19",
+      "specKind": "caret",
+      "installed": true,
+      "installedVersion": "19.3.3",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "config",
+      "referenceDetail": [
+        "type-only package consumed by the TypeScript compiler (tsconfig.json present)"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "@types/react-dom",
+      "section": "devDependencies",
+      "declared": "^19",
+      "specKind": "caret",
+      "installed": true,
+      "installedVersion": "19.3.0",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "config",
+      "referenceDetail": [
+        "type-only package consumed by the TypeScript compiler (tsconfig.json present)"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "buffer",
+      "section": "dependencies",
+      "declared": "6.0.3",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "6.0.3",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "src/lib/polyfills.ts"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "eslint",
+      "section": "devDependencies",
+      "declared": "^9",
+      "specKind": "caret",
+      "installed": true,
+      "installedVersion": "9.39.5",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "config",
+      "referenceDetail": [
+        "imported in eslint.config.mjs",
+        "invoked in package.json scripts (\"eslint\")",
+        "named in eslint.config.mjs"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "eslint-config-next",
+      "section": "devDependencies",
+      "declared": "16.4.6",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "16.4.6",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "config",
+      "referenceDetail": [
+        "imported in eslint.config.mjs",
+        "named in eslint.config.mjs"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "next",
+      "section": "dependencies",
+      "declared": "16.4.6",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "16.4.6",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "app/api/balances/route.ts",
+        "app/api/faucet/route.ts",
+        "app/api/market/[pda]/route.ts",
+        "app/api/markets/route.ts",
+        "app/api/portfolio/route.ts",
+        "app/create/page.tsx",
+        "app/how/page.tsx",
+        "app/layout.tsx",
+        "app/market/[pda]/page.tsx",
+        "app/page.tsx",
+        "app/portfolio/page.tsx",
+        "src/components/MarketCard.tsx"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "react",
+      "section": "dependencies",
+      "declared": "19.3.0",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "19.3.0",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "app/create/page.tsx",
+        "app/layout.tsx",
+        "app/market/[pda]/page.tsx",
+        "app/page.tsx",
+        "app/portfolio/page.tsx",
+        "src/components/Countdown.tsx",
+        "src/components/PriceChart.tsx",
+        "src/components/TradeBox.tsx",
+        "src/components/WalletButton.tsx",
+        "src/lib/wallet.tsx"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "react-dom",
+      "section": "dependencies",
+      "declared": "19.3.0",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "19.3.0",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "none",
+      "referenceDetail": [],
+      "majorMismatch": false
+    },
+    {
+      "name": "tailwindcss",
+      "section": "devDependencies",
+      "declared": "4.3.3",
+      "specKind": "exact",
+      "installed": true,
+      "installedVersion": "4.3.3",
+      "license": "MIT",
+      "licenseFlag": "permissive-or-other",
+      "reference": "code",
+      "referenceDetail": [
+        "app/globals.css"
+      ],
+      "majorMismatch": false
+    },
+    {
+      "name": "typescript",
+      "section": "devDependencies",
+      "declared": "^5",
+      "specKind": "caret",
+      "installed": true,
+      "installedVersion": "5.9.3",
+      "license": "Apache-2.0",
+      "licenseFlag": "permissive-or-other",
+      "reference": "config",
+      "referenceDetail": [
+        "compiler driven by tsconfig.json"
+      ],
+      "majorMismatch": false
+    }
+  ],
+  "findings": {
+    "notInstalled": [],
+    "possiblyUnused": [
+      {
+        "name": "react-dom",
+        "section": "dependencies",
+        "note": "required at runtime by React/Next.js renderers even with no direct import"
+      }
+    ],
+    "duplicates": [],
+    "riskySpecs": [],
+    "licenseFlags": [],
+    "majorMismatches": [],
+    "undeclaredImports": []
+  },
+  "versionProfile": {
+    "exact": 11,
+    "caret": 5,
+    "tilde": 0,
+    "range": 0,
+    "other": 0,
+    "pre1": 2
+  },
+  "licenseSummary": {
+    "copyleft": 0,
+    "weakCopyleft": 0,
+    "missing": 0,
+    "unlicensed": 0,
+    "customReference": 0,
+    "ok": 16
+  },
+  "scan": {
+    "sourceFiles": 25,
+    "cssFiles": 1,
+    "configFiles": 3,
+    "codeReferences": {
+      "next": [
+        "app/api/balances/route.ts",
+        "app/api/faucet/route.ts",
+        "app/api/market/[pda]/route.ts",
+        "app/api/markets/route.ts",
+        "app/api/portfolio/route.ts",
+        "app/create/page.tsx",
+        "app/how/page.tsx",
+        "app/layout.tsx",
+        "app/market/[pda]/page.tsx",
+        "app/page.tsx",
+        "app/portfolio/page.tsx",
+        "src/components/MarketCard.tsx"
+      ],
+      "@solana/web3.js": [
+        "app/api/balances/route.ts",
+        "app/api/faucet/route.ts",
+        "app/api/portfolio/route.ts",
+        "app/portfolio/page.tsx",
+        "src/components/TradeBox.tsx",
+        "src/lib/constants.ts",
+        "src/lib/pm-amm-helpers.ts",
+        "src/lib/server.ts",
+        "src/lib/wallet.tsx"
+      ],
+      "react": [
+        "app/create/page.tsx",
+        "app/layout.tsx",
+        "app/market/[pda]/page.tsx",
+        "app/page.tsx",
+        "app/portfolio/page.tsx",
+        "src/components/Countdown.tsx",
+        "src/components/PriceChart.tsx",
+        "src/components/TradeBox.tsx",
+        "src/components/WalletButton.tsx",
+        "src/lib/wallet.tsx"
+      ],
+      "@anchor-lang/core": [
+        "src/components/TradeBox.tsx",
+        "src/lib/wallet.tsx"
+      ],
+      "@pm-amm/sdk": [
+        "src/components/TradeBox.tsx",
+        "src/lib/pm-amm-helpers.ts",
+        "src/lib/server.ts",
+        "src/lib/wallet.tsx"
+      ],
+      "@solana/spl-token": [
+        "src/components/TradeBox.tsx"
+      ],
+      "buffer": [
+        "src/lib/polyfills.ts"
+      ],
+      "tailwindcss": [
+        "app/globals.css"
+      ]
+    },
+    "configReferences": {
+      "eslint": [
+        "imported in eslint.config.mjs",
+        "invoked in package.json scripts (\"eslint\")",
+        "named in eslint.config.mjs"
+      ],
+      "eslint-config-next": [
+        "imported in eslint.config.mjs",
+        "named in eslint.config.mjs"
+      ],
+      "next": [
+        "imported in next.config.ts",
+        "invoked in package.json scripts (\"next\")",
+        "named in next.config.ts",
+        "named in tsconfig.json"
+      ],
+      "@tailwindcss/turbopack": [
+        "named in next.config.ts"
+      ],
+      "typescript": [
+        "compiler driven by tsconfig.json"
+      ],
+      "@types/node": [
+        "type-only package consumed by the TypeScript compiler (tsconfig.json present)"
+      ],
+      "@types/react": [
+        "type-only package consumed by the TypeScript compiler (tsconfig.json present)"
+      ],
+      "@types/react-dom": [
+        "type-only package consumed by the TypeScript compiler (tsconfig.json present)"
+      ]
+    },
+    "configFileNames": [
+      "eslint.config.mjs",
+      "next.config.ts",
+      "tsconfig.json"
+    ]
+  },
+  "notes": [
+    "Workspace/monorepo markers detected (pnpm-workspace.yaml or \"workspaces\") — some dependencies may be declared at the workspace root; audit that root too."
+  ]
+}

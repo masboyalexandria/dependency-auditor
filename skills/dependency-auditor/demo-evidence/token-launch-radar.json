@@ -1,0 +1,68 @@
+{
+  "tool": "dependency-auditor",
+  "version": "1.0.0",
+  "projectDir": "/home/hatch/workspace/makefun-token-radar",
+  "projectName": "token-launch-radar",
+  "offline": true,
+  "verdict": "green",
+  "blockers": [],
+  "warnings": [],
+  "counts": {
+    "declared": 0,
+    "dependencies": 0,
+    "devDependencies": 0,
+    "installed": 0,
+    "notInstalled": 0,
+    "referencedInCode": 0,
+    "referencedInConfig": 0,
+    "noReferenceFound": 0,
+    "duplicates": 0,
+    "riskySpecs": 0,
+    "licenseFlags": 0,
+    "majorMismatches": 0,
+    "undeclaredImports": 0,
+    "filesScanned": 4
+  },
+  "lockfiles": {
+    "found": [],
+    "manager": "npm",
+    "status": "missing"
+  },
+  "packages": [],
+  "findings": {
+    "notInstalled": [],
+    "possiblyUnused": [],
+    "duplicates": [],
+    "riskySpecs": [],
+    "licenseFlags": [],
+    "majorMismatches": [],
+    "undeclaredImports": []
+  },
+  "versionProfile": {
+    "exact": 0,
+    "caret": 0,
+    "tilde": 0,
+    "range": 0,
+    "other": 0,
+    "pre1": 0
+  },
+  "licenseSummary": {
+    "copyleft": 0,
+    "weakCopyleft": 0,
+    "missing": 0,
+    "unlicensed": 0,
+    "customReference": 0,
+    "ok": 0
+  },
+  "scan": {
+    "sourceFiles": 3,
+    "cssFiles": 1,
+    "configFiles": 0,
+    "codeReferences": {},
+    "configReferences": {},
+    "configFileNames": []
+  },
+  "notes": [
+    "No lockfile and no declared dependencies — a lockfile is unnecessary until the first dependency is added."
+  ]
+}
